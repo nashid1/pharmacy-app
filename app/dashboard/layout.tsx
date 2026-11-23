@@ -18,8 +18,7 @@ const BOTH: Role[] = ['admin', 'salesman']
 const NAV: { k: string; i: string; roles: Role[]; href?: string }[] = [
   { k: 'Dashboard', i: 'dash', roles: BOTH, href: '/dashboard' },
   { k: 'Salesman Management', i: 'users', roles: ['admin'], href: '/dashboard/salesmen' },
-  { k: 'Medicine Companies', i: 'building', roles: ['admin'] },
-  { k: 'Medicine Management', i: 'pill', roles: ['admin'] },
+{ k: 'Medicine Companies', i: 'building', roles: ['admin'], href: '/dashboard/companies' },  { k: 'Medicine Management', i: 'pill', roles: ['admin'] },
   { k: 'Stock Management', i: 'box', roles: ['admin'] },
   { k: 'Sales & Billing', i: 'cart', roles: BOTH },
   { k: 'Sales History', i: 'history', roles: BOTH },

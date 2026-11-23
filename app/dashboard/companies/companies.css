@@ -1,0 +1,13 @@
+.cd.v{background:#f3eeff;border-color:#e2d6fb}
+.cd.v .cd-ic{background:#7c3aed}
+.cd.v h4{color:#5b21b6}
+.cd.v small{color:#6d5aa8}
+
+.cp-banner{position:relative;align-self:stretch;border-radius:16px;border:1px solid #cfe0f8;overflow:hidden;background:#eaf3ff}
+.cp-banner img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center 50%}
+
+.cp-addbtn{margin-top:0}
+.sm-modal select{display:block;width:100%;height:46px;margin-top:6px;border:1px solid #d5e2f5;border-radius:10px;padding:0 14px;font:inherit;font-size:14.5px;background:#f7faff;color:#0f2a5c}
+.sm-modal select:focus{outline:2px solid #1363d6;outline-offset:1px;background:#fff}
+.sm-modal input:disabled,.sm-modal select:disabled{background:#f1f5fb;color:#0f2a5c;opacity:1}
+.sm-modal{max-height:92vh;overflow-y:auto}
