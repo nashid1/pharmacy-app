@@ -158,3 +158,6 @@ card ===== */
 
 @media (max-width:760px){.lp-bub.b5,.lp-bub.b10{display:none}}
 @media (prefers-reduced-motion:reduce){.lp-glow,.lp-wave,.lp-bub{animation:none!important}.lp-bub{opacity:.5;bottom:20%}}
+/* login theke dashboard e jawar shomoy fade-out */
+.lp.leaving{animation:lp-out .6s ease-in forwards}
+@keyframes lp-out{to{opacity:0;scale:1.06;filter:blur(8px)}}

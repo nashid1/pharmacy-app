@@ -3,7 +3,13 @@ import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { createClient } from '../../utils/supabase/client'
 import './dashboard.css'
+import { Poppins } from 'next/font/google'
 
+const poppins = Poppins({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--dh-font',
+})
 const ICONS: Record<string, string> = {
   dash: 'M3 3h8v8H3zM13 3h8v5h-8zM13 10h8v11h-8zM3 13h8v8H3z',
   users: 'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8',
@@ -113,22 +119,16 @@ export default function Dashboard() {
     router.replace('/')
   }
 
-  if (!role) return <div className="dh" style={{ padding: 40 }}>Loading...</div>
-
+if (!role) return <div className="dh" style={{ padding: 40 }}>Loading...</div>
   const title = role === 'admin' ? 'Admin Dashboard' : 'Salesman Dashboard'
   const dateText = now ? now.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : ''
   const timeText = now ? now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' }) : ''
 
   return (
-    <div className="dh">
+    <div className={`dh ${poppins.variable}`}>
       <header className="tb">
         <div className="tb-logo">
-          <svg viewBox="0 0 100 100" aria-hidden="true">
-            <path d="M32 8h36a8 8 0 0 1 8 8v16h16a8 8 0 0 1 8 8v28a8 8 0 0 1-8 8H76v8a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8v-8H8a8 8 0 0 1-8-8V40a8 8 0 0 1 8-8h16V16a8 8 0 0 1 8-8z" fill="#1363d6" />
-            <rect x="30" y="38" width="40" height="38" rx="6" fill="#fff" />
-            <path d="M47 50h6v8h8v6h-8v8h-6v-8h-8v-6h8z" fill="#18a96b" />
-          </svg>
-          <div><b>Pharmacy</b><span>Management Software</span></div>
+          <img src="/logo-wide.png" alt="Pharmacy Management Software" />
         </div>
         <div className="tb-search">
           <Ic n="search" />

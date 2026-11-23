@@ -16,6 +16,7 @@ export default function LoginPage() {
   const [show, setShow] = useState(false);
   const [remember, setRemember] = useState(true);
   const [loading, setLoading] = useState(false);
+  const [leaving, setLeaving] = useState(false);
   const [msg, setMsg] = useState<{ text: string; ok: boolean }>({ text: "", ok: false });
 
   // mouse এর সাথে 3D tilt (re-render ছাড়াই)
@@ -58,7 +59,9 @@ export default function LoginPage() {
       return;
     }
     setMsg({ text: "Login successful!", ok: true });
-    router.push("/dashboard");
+  setLeaving(true);
+await new Promise((r) => setTimeout(r, 600));
+router.push("/dashboard");
   } catch {
     setMsg({ text: "Login failed. Please try again.", ok: false });
   } finally {
@@ -67,7 +70,8 @@ export default function LoginPage() {
 };
 
   return (
-    <main className="lp" ref={rootRef} onPointerMove={onMove} onPointerLeave={onLeave}>
+    <main className={`lp${leaving ? " leaving" : ""}`}
+     ref={rootRef} onPointerMove={onMove} onPointerLeave={onLeave}>
       <video className="lp-video" src="/login-bg.mp4" poster="/poster.jpg" autoPlay muted loop playsInline preload="auto" />
       <div className="lp-wash" />
 
