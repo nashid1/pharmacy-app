@@ -1,0 +1,87 @@
+/* Sales & Billing — builds on salesmen.css + medicines.css */
+.sb-gap{margin-top:18px}
+.mc-tabs .t-Cream .ic{color:#0f766e}
+.mc-tabs .t-Other .ic{color:#64748b}
+.mc-tabs button.on .ic{color:#fff}
+
+.sb-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:18px;margin-top:18px;align-items:start}
+@media (max-width:1100px){.sb-grid{grid-template-columns:1fr}}
+.sb-card{padding:18px 22px}
+.sb-card h3{margin:0;font-size:17px;color:#0b3d91}
+.sb-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.sb-note{font-size:13.5px;color:#5b6b86;margin:0}
+.sb-search{margin:0 0 12px}
+.sb-card .mc-tabs{margin-bottom:12px}
+.sb-card .mc-tabs button{height:36px;padding:0 12px;font-size:13px}
+.sb-list{max-height:340px;overflow:auto;border:1px solid #e3ebf7;border-radius:12px}
+.sb-list table,.sb-bill table{width:100%}
+.sb-stk{display:inline-block;min-width:44px;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600;background:#e3f7ee;color:#0f8a57}
+.sb-stk.low{background:#fff0dc;color:#c2610c}
+.sb-stk.out{background:#fdecee;color:#d1323a}
+.sb-add{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border:0;border-radius:8px;background:#1363d6;color:#fff;font:inherit;font-size:13px;font-weight:500;cursor:pointer}
+.sb-add:hover{background:#0f56bd}
+.sb-add:disabled{background:#b9c7dd;cursor:not-allowed}
+
+.sb-bill-hd{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-radius:12px 12px 0 0;background:#0b3d91;color:#fff;font-weight:600}
+.sb-bill-hd small{font-weight:400;font-size:13px;opacity:.9}
+.sb-bill{padding:0;overflow:hidden}
+.sb-bill-body{min-height:210px;max-height:290px;overflow:auto}
+.sb-qty{width:64px;height:34px;border:1px solid #d5e2f5;border-radius:8px;padding:0 8px;font:inherit;font-size:14px;background:#f7faff;color:#0f2a5c}
+.sb-cust{padding:10px 18px;background:#f2f7ff;font-size:13.5px;color:#0b3d91;border-top:1px solid #e3ebf7}
+.sb-sum{padding:12px 18px 0}
+.sb-sum div{display:flex;justify-content:space-between;align-items:center;padding:6px 0;font-size:14.5px;color:#0f2a5c}
+.sb-sum select{height:36px;border:1px solid #d5e2f5;border-radius:8px;padding:0 10px;font:inherit;background:#fff;color:#0f2a5c}
+.sb-total{margin-top:8px;padding:14px 18px;background:#e6f0ff;display:flex;justify-content:space-between;font-size:18px;font-weight:700;color:#0b3d91}
+.sb-err{margin:10px 18px 0;color:#d1323a;font-size:13.5px}
+
+.sb-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px;align-items:center}
+.sb-spacer{flex:1}
+.sb-btn{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 20px;border:0;border-radius:10px;background:#1363d6;color:#fff;font:inherit;font-size:14.5px;font-weight:500;cursor:pointer}
+.sb-btn:hover{filter:brightness(.93)}
+.sb-btn.red{background:#e5484d}
+.sb-btn.green{background:#16a34a;font-size:16px;padding:0 28px;font-weight:600}
+.sb-btn:disabled{opacity:.6;cursor:not-allowed}
+.sb-btn .ic{width:18px;height:18px}
+
+.sb-total-row td{font-weight:700;background:#f2f7ff}
+
+/* Taka sign */
+.tk{white-space:nowrap}
+.tk i{font-style:normal;font-family:var(--tk-font),'Noto Sans Bengali','Nirmala UI',sans-serif;font-weight:600;font-size:1.05em;margin-right:2px}
+
+/* Custom discount */
+.sb-dwrap{display:inline-flex;align-items:center;gap:8px;margin-left:auto;margin-right:18px}
+.sb-dinp{width:96px;height:36px;border:1px solid #d5e2f5;border-radius:8px;padding:0 10px;font:inherit;font-size:14px;text-align:right;background:#f7faff;color:#0f2a5c}
+.sb-dinp:focus{outline:2px solid #1363d6;outline-offset:1px;background:#fff}
+.sb-seg{display:inline-flex;border:1px solid #d5e2f5;border-radius:8px;overflow:hidden}
+.sb-seg button{min-width:40px;height:34px;border:0;background:#fff;color:#0b3d91;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.sb-seg button.on{background:#1363d6;color:#fff}
+.sb-paper{height:46px;border:1px solid #d5e2f5;border-radius:10px;padding:0 12px;font:inherit;font-size:14px;background:#fff;color:#0b3d91;cursor:pointer}
+
+/* Receipt: hidden on screen, the only thing printed */
+.sb-receipt{display:none}
+.sb-receipt img{height:56px;width:auto}
+.sb-receipt h2{margin:10px 0 2px;font-size:18px;color:#0b3d91}
+.sb-receipt p{margin:2px 0;font-size:13px;color:#33435f}
+.sb-receipt table{width:100%;border-collapse:collapse;margin-top:12px;font-size:13px}
+.sb-receipt th,.sb-receipt td{padding:6px 4px;border-bottom:1px solid #d5e2f5;text-align:left}
+.sb-receipt .r{text-align:right}
+.sb-receipt .sum{margin-top:10px;margin-left:auto;width:55%;font-size:13.5px}
+.sb-receipt .sum div{display:flex;justify-content:space-between;padding:3px 0}
+.sb-receipt .sum .tot{font-weight:700;font-size:16px;border-top:2px solid #1363d6;margin-top:4px;padding-top:6px}
+.sb-receipt .draft{color:#c2610c;font-weight:600}
+
+@media print{
+  @page{margin:0}
+  html,body{height:auto!important;overflow:visible!important}
+  body *{visibility:hidden}
+  .sb-receipt,.sb-receipt *{visibility:visible}
+  .sb-receipt{display:block;position:absolute;left:0;top:0;width:100%;box-sizing:border-box;padding:14mm}
+}
+
+/* Dashboard > Page name: bold curved box on every page */
+.sm-crumb{display:flex;align-items:center;gap:8px;align-self:flex-start;padding:10px 20px;background:#fff;border:2px solid #1363d6;border-radius:999px;box-shadow:0 6px 16px rgba(19,99,214,.18);font-size:15px;font-weight:700;color:#0b3d91;white-space:nowrap}
+.sm-crumb .ic{width:20px;height:20px;color:#1363d6}
+.sm-crumb a{color:#1363d6;font-weight:600;text-decoration:none}
+.sm-crumb a:hover{color:#0b3d91}
+.sm-crumb b{color:#0b3d91;font-weight:800}

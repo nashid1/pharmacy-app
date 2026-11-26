@@ -48,6 +48,7 @@ export default function Companies() {
   const [busy, setBusy] = useState(false)
   const [err, setErr] = useState('')
   const [form, setForm] = useState(EMPTY)
+  const [counts, setCounts] = useState<Record<string, number>>({})
 
   const load = useCallback(async () => {
     const { data, error } = await createClient()
@@ -55,6 +56,14 @@ export default function Companies() {
       .select('*')
       .order('created_at', { ascending: true })
     if (!error) setRows((data || []) as Row[])
+    const m = await createClient().from('medicines').select('company_id')
+    if (!m.error) {
+      const o: Record<string, number> = {}
+      ;(m.data || []).forEach((x: { company_id: string | null }) => {
+        if (x.company_id) o[x.company_id] = (o[x.company_id] || 0) + 1
+      })
+      setCounts(o)
+    }
     setLoading(false)
   }, [])
 
@@ -114,7 +123,7 @@ export default function Companies() {
       address: form.address.trim(),
       status: form.status,
     }
-    let error: { message: string } | null = null
+    let error: { message: string; code?: string } | null = null
     if (modal.t === 'add') {
       error = (await db.from('companies').insert(body)).error
       if (!error) say('Company added')
@@ -126,7 +135,7 @@ export default function Companies() {
       if (!error) say('Company deleted')
     }
     if (error) {
-      setErr(error.message || 'Something went wrong')
+      setErr(error.code === '23503' ? 'This company has medicines. Delete or move its medicines first.' : error.message || 'Something went wrong')
     } else {
       setModal(null)
       await load()
@@ -162,7 +171,7 @@ export default function Companies() {
       <div className="cards">
         <div className="cd b"><span className="cd-ic"><Icon d={BUILDING} /></span><div><h4>Total Companies</h4><strong>{total}</strong><small>All companies</small></div></div>
         <div className="cd g"><span className="cd-ic"><Icon d={CHECK} /></span><div><h4>Active Companies</h4><strong>{active}</strong><small>Currently supplying</small></div></div>
-        <div className="cd v"><span className="cd-ic"><Icon d={PILL} /></span><div><h4>Total Medicines</h4><strong>0</strong><small>Across all companies</small></div></div>
+        <div className="cd v"><span className="cd-ic"><Icon d={PILL} /></span><div><h4>Total Medicines</h4><strong>{Object.values(counts).reduce((a, b) => a + b, 0)}</strong><small>Across all companies</small></div></div>
         <div className="cp-banner">
           <img src="/companies-banner.jpg" alt="Trusted Brands for Better Health" />
         </div>
@@ -216,7 +225,7 @@ export default function Companies() {
                   </td>
                   <td><b>{r.company_code}</b></td>
                   <td>{r.contact_person || '-'}</td>
-                  <td>0</td>
+                  <td>{counts[r.id] || 0}</td>
                   <td><span className={`chip ${r.status === 'active' ? 'paid' : 'near'}`}>{r.status === 'active' ? 'Active' : 'Inactive'}</span></td>
                   <td>
                     <div className="sm-acts">

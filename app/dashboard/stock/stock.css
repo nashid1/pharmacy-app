@@ -1,0 +1,93 @@
+/* Stock Management — builds on salesmen.css + medicines.css */
+.st-right{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.st-admin{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:10px;background:#e3f7ee;border:1px solid #b9e8d2;color:#0f8a57;font-size:13.5px;font-weight:500}
+.st-admin .ic{width:18px;height:18px}
+
+.st-tabs{margin:18px 0 0}
+.mc-tabs .t-overview .ic{color:#1363d6}
+.mc-tabs .t-in .ic{color:#0f8a57}
+.mc-tabs .t-out .ic{color:#e5484d}
+.mc-tabs .t-adjust .ic{color:#1363d6}
+.mc-tabs .t-batch .ic{color:#1363d6}
+.mc-tabs .t-history .ic{color:#1363d6}
+.mc-tabs .t-alerts .ic{color:#1363d6}
+.mc-tabs .t-reports .ic{color:#1363d6}
+.mc-tabs button.on .ic{color:#fff}
+
+.st-two{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;margin-top:18px}
+@media (max-width:980px){.st-two{grid-template-columns:1fr}}
+.st-gap{margin-top:18px}
+.st-card{padding:18px 22px}
+.st-card h3,.st-h,.st-pad h3{margin:0;font-size:17px;color:#0b3d91}
+.st-pad{padding:18px 22px 6px}
+.st-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px}
+.st-note{font-size:13.5px;color:#5b6b86;margin:0}
+.st-link{border:0;background:none;color:#1363d6;font:inherit;font-size:14px;font-weight:500;cursor:pointer}
+.st-link:hover{text-decoration:underline}
+.st-leg{display:flex;justify-content:center;gap:18px;font-size:13px;color:#33435f;margin-bottom:4px}
+.st-leg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.st-leg .in{background:#1363d6}
+.st-leg .out{background:#0f8a57}
+.st-chart{width:100%;height:auto;display:block}
+
+.st-als{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+.st-al{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-radius:12px;border:1px solid}
+.st-al b{display:block;color:#0f2a5c}
+.st-al small{font-size:13px}
+.st-al.red{background:#fdecee;border-color:#f6c9cc}
+.st-al.red small{color:#d1323a}
+.st-al.amber{background:#fff4e5;border-color:#fbd9a5}
+.st-al.amber small{color:#b45309}
+
+.mc-st.out{background:#fde2e4;color:#b4232a}
+.st-type{display:inline-block;padding:4px 12px;border-radius:8px;font-size:13px;font-weight:500}
+.st-type.in{background:#e3f7ee;color:#0f8a57}
+.st-type.out{background:#fdecee;color:#d1323a}
+.st-type.adjust{background:#e6f0ff;color:#1363d6}
+
+.st-listbar{align-items:center;flex-wrap:wrap}
+.st-table{min-width:1280px}
+.st-table td,.st-table th{text-align:center}
+.st-table td:nth-child(3){text-align:left}
+.st-img{display:inline-flex;align-items:center;justify-content:center;width:42px;height:32px;border-radius:8px;background:#e6f0ff;color:#1363d6}
+.st-img .ic{width:18px;height:18px}
+.st-cur{color:#0b3d91}
+
+.st-form{margin-top:18px;max-width:760px}
+.st-form h3{margin-bottom:12px}
+.st-form .mc-grid label{display:block;font-size:13.5px;font-weight:500;color:#0b3d91;margin-bottom:14px}
+.st-form .mc-grid .full{grid-column:1/-1}
+.st-form input,.st-form select{display:block;width:100%;height:46px;margin-top:6px;border:1px solid #d5e2f5;border-radius:10px;padding:0 14px;font:inherit;font-size:14.5px;background:#f7faff;color:#0f2a5c;box-sizing:border-box}
+.st-form input:focus,.st-form select:focus{outline:2px solid #1363d6;outline-offset:1px;background:#fff}
+
+.st-rep{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:12px}
+.st-box{padding:14px 16px;border-radius:12px;background:#f2f7ff;border:1px solid #d5e2f5}
+.st-box small{display:block;color:#5b6b86;font-size:13px}
+.st-box strong{display:block;margin-top:4px;font-size:22px;color:#0b3d91}
+
+.st-dl{display:grid;gap:8px;margin:6px 0 4px}
+.st-dl div{display:flex;justify-content:space-between;gap:16px;font-size:14.5px;padding-bottom:8px;border-bottom:1px solid #e3ebf7}
+.st-dl span{color:#5b6b86}
+
+.st-printdate{display:none;margin:0 0 12px;color:#5b6b86;font-size:13px}
+.st-printlogo{display:none}
+@media print{
+      @page{margin:0}
+  html,body{height:auto!important;overflow:visible!important}
+  body *{visibility:hidden}
+  .st-print,.st-print *{visibility:visible}
+  .st-print{position:absolute;left:0;top:0;width:100%;box-sizing:border-box;padding:14mm;box-shadow:none;border:0}  .st-noprint{display:none!important}
+  .st-printdate{display:block}
+}
+  .st-printlogo{display:block;margin-bottom:14px;padding-bottom:12px;border-bottom:2px solid #1363d6}
+  .st-printlogo img{height:60px;width:auto}
+  
+/* Delete button and popup */
+.st-hr{display:flex;align-items:center;gap:12px}
+.st-del{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border:1px solid #f6c9cc;border-radius:10px;background:#fff;color:#d1323a;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
+.st-del:hover{background:#fdecee}
+.st-del .ic{width:16px;height:16px}
+.sm-modal .st-chk{display:flex;align-items:flex-start;gap:10px;margin:12px 0;font-size:14px;font-weight:400}
+.sm-modal .st-chk input{display:inline-block;width:18px;height:18px;margin:2px 0 0;padding:0;flex:none}
+
+/* Dashboard > Stock Management: bold curved box */

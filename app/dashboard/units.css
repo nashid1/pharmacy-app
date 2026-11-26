@@ -1,0 +1,18 @@
+/* helper text in medicine form */
+.mc-help{display:block;margin-top:4px;font-size:12px;font-weight:400;color:#5b6f93}
+
+/* box / piece in Sales & Billing */
+.sb-adds{display:flex;gap:6px;flex-wrap:nowrap}
+.sb-unit{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:6px;background:#e6f0ff;color:#1363d6;font-size:12px;font-weight:500;white-space:nowrap}
+.sb-sub{margin:14px 0 8px;font-size:14px;color:#0b3d91}
+.sb-shop{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:12px;align-items:end}
+.sb-shop label{display:block;font-size:13px;font-weight:500;color:#0f2a5c}
+.sb-shop input{display:block;width:100%;height:42px;margin-top:6px;border:1px solid #d5e2f5;border-radius:10px;padding:0 12px;font:inherit;font-size:14px;background:#f7faff}
+.sb-shop input:focus{outline:2px solid #1363d6;outline-offset:1px;background:#fff}
+@media (max-width:900px){.sb-shop{grid-template-columns:1fr}}
+
+/* receipt shop header */
+.rc-head span{display:block}
+.rc-head .rc-title{margin-top:3px;font-weight:600}
+
+.sb-cust.warn{background:#fff4e5;color:#b45309;border-top-color:#fbd9a5}
