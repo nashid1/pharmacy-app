@@ -1,0 +1,35 @@
+/* Settings — builds on salesmen.css, medicines.css, profile.css */
+.se-grid{display:grid;grid-template-columns:270px minmax(0,1fr);gap:18px;align-items:start}
+@media (max-width:900px){.se-grid{grid-template-columns:1fr}}
+.se-nav{display:flex;flex-direction:column;gap:10px;padding:14px}
+.se-nav button{display:flex;align-items:center;gap:12px;height:52px;padding:0 16px;border:1px solid #d5e2f5;border-radius:12px;background:#fff;color:#0b3d91;font:inherit;font-size:15px;font-weight:600;cursor:pointer;text-align:left;transition:transform .15s,box-shadow .15s,background .15s}
+.se-nav button .ic{width:22px;height:22px;color:#1363d6;flex:none}
+.se-nav button:hover{background:#eef4ff;transform:translateX(3px)}
+.se-nav button.on{background:#1363d6;border-color:#1363d6;color:#fff;box-shadow:0 8px 16px rgba(19,99,214,.3)}
+.se-nav button.on .ic{color:#fff}
+.se-main{min-width:0}
+
+.se-row{display:grid;grid-template-columns:210px minmax(0,1fr);align-items:center;gap:14px;margin-bottom:14px;font-size:15px;font-weight:500;color:#0b2a5c}
+@media (max-width:640px){.se-row{grid-template-columns:1fr;gap:6px}}
+.se-row input,.se-row select{width:100%;height:46px;border:1px solid #d5e2f5;border-radius:10px;padding:0 14px;font:inherit;font-size:15px;font-weight:400;background:#f7faff;color:#0f2a5c}
+.se-row input:focus,.se-row select:focus{outline:2px solid #1363d6;outline-offset:1px;background:#fff}
+.se-note{margin:10px 0 0;font-size:13.5px;line-height:1.5;color:#5b6b86}
+.se-actions{display:flex;justify-content:center;margin-top:16px}
+.se-btn{width:auto;padding:0 32px}
+
+.se-tg>div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #eef2f9;font-size:15.5px;color:#0f2a5c}
+.se-tg>div:last-child{border-bottom:0}
+
+.se-info{display:flex;flex-direction:column;margin-bottom:16px}
+.se-info>div{display:grid;grid-template-columns:24px 1fr auto;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #eef2f9;font-size:15px;color:#0f2a5c}
+.se-info .ic{width:20px;height:20px;color:#1363d6}
+.se-info b{font-weight:600}
+.se-green{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:50px;border:0;border-radius:12px;background:#18a96b;color:#fff;font:inherit;font-size:16px;font-weight:600;cursor:pointer;box-shadow:0 8px 16px rgba(24,169,107,.28)}
+.se-green:hover{background:#12915c}
+.se-green:disabled{opacity:.65;cursor:default}
+.se-green .ic{width:22px;height:22px}
+
+.se-rows>div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #eef2f9;font-size:15px;color:#0f2a5c}
+.se-rows>div:last-child{border-bottom:0}
+.se-rows span{color:#5b6b86}
+.se-rows b{font-weight:600;text-align:right}

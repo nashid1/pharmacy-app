@@ -1,0 +1,5 @@
+/* Live dashboard: only small extras, the main look comes from dashboard.css */
+.tk{white-space:nowrap}
+.tk i{font-style:normal;font-family:var(--tk-font),'Noto Sans Bengali','Nirmala UI',sans-serif;font-weight:600;font-size:1.05em;margin-right:2px}
+.dl-chart{width:100%;height:auto;display:block}
+.pn h3 a{cursor:pointer}

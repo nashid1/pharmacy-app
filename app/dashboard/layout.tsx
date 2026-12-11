@@ -7,7 +7,7 @@ import { createClient } from '../../utils/supabase/client'
 import { Ic } from './icons'
 import { UserContext, type Role, type UserInfo } from './user-context'
 import './dashboard.css'
-
+import IdleLogout from './idle-logout'
 const poppins = Poppins({
   subsets: ['latin'],
   weight: ['400', '500', '600', '700', '800'],
@@ -22,12 +22,12 @@ const NAV: { k: string; i: string; roles: Role[]; href?: string }[] = [
 { k: 'Medicine Management', i: 'pill', roles: ['admin'], href: '/dashboard/medicines' },
   { k: 'Stock Management', i: 'box', roles: ['admin'], href: '/dashboard/stock' },
   { k: 'Sales & Billing', i: 'cart', roles: BOTH, href: '/dashboard/sales' },
-  { k: 'Sales History', i: 'history', roles: BOTH },
-  { k: 'Reports & Analytics', i: 'chart', roles: ['admin'] },
-  { k: 'Customer Management', i: 'user', roles: BOTH },
-  { k: 'Alerts & Notifications', i: 'bell', roles: BOTH },
-  { k: 'Profile & Security', i: 'shield', roles: BOTH },
-  { k: 'Settings', i: 'gear', roles: ['admin'] },
+{ k: 'Sales History', i: 'history', roles: BOTH, href: '/dashboard/history' },
+{ k: 'Reports & Analytics', i: 'chart', roles: ['admin'], href: '/dashboard/reports' },
+{ k: 'Customer Management', i: 'user', roles: BOTH, href: '/dashboard/customers' },
+  { k: 'Alerts & Notifications', i: 'bell', roles: BOTH, href: '/dashboard/alerts' },
+  { k: 'Profile & Security', i: 'shield', roles: BOTH, href: '/dashboard/profile' },
+  { k: 'Settings', i: 'gear', roles: ['admin'], href: '/dashboard/settings' },
 ]
 
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {
@@ -67,6 +67,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
 
   return (
     <UserContext.Provider value={user}>
+          <IdleLogout />
       <div className={`dh ${poppins.variable}`}>
         <header className="tb">
           <div className="tb-logo">

@@ -1,0 +1,39 @@
+/* Reports & Analytics — builds on salesmen.css, medicines.css, history.css */
+.rp-spacer{flex:1}
+.rp-two{display:grid;grid-template-columns:1.25fr 1fr;gap:18px}
+.rp-two.b{grid-template-columns:1fr 1.25fr}
+@media (max-width:1000px){.rp-two,.rp-two.b{grid-template-columns:1fr}}
+.rp-card{padding:18px 22px;min-width:0}
+.rp-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
+.rp-head h3{margin:0;display:flex;align-items:center;gap:10px;font-size:17px;color:#0b3d91}
+.rp-head h3 .ic{width:20px;height:20px;color:#1363d6}
+.rp-leg{display:flex;gap:16px;font-size:13px;color:#33435f}
+.rp-leg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.rp-leg .a{background:#1363d6}
+.rp-leg .b{background:#18a96b}
+.rp-chart{width:100%;height:auto;display:block}
+.rp-empty{margin:14px 0;color:#5b6b86;font-size:14px;text-align:center}
+
+.rp-top{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.rp-trow{display:grid;grid-template-columns:22px minmax(90px,1.2fr) 2fr 52px 70px;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #eef2f9;font-size:14px;color:#0f2a5c}
+.rp-trow:last-child{border-bottom:0}
+.rp-n{color:#5b6b86;font-weight:600}
+.rp-track{height:8px;border-radius:999px;background:#e3ebf7;overflow:hidden}
+.rp-track i{display:block;height:100%;border-radius:999px}
+.rp-p{text-align:right;color:#5b6b86}
+.rp-q{text-align:right;font-weight:600}
+
+.rp-pie{display:flex;align-items:center;gap:26px;flex-wrap:wrap;padding:8px 0}
+.rp-circle{width:170px;height:170px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 4px #fff,0 8px 20px rgba(19,99,214,.15)}
+.rp-cats{flex:1;min-width:150px;display:flex;flex-direction:column;gap:12px}
+.rp-cats div{display:flex;align-items:center;gap:10px;font-size:14.5px;color:#0f2a5c}
+.rp-cats i{width:11px;height:11px;border-radius:50%;flex:none}
+.rp-cats span{flex:1}
+.rp-cats b{font-weight:600}
+
+.rp-act{display:flex;flex-direction:column}
+.rp-act div{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid #eef2f9;font-size:14px;color:#0f2a5c}
+.rp-act div:last-child{border-bottom:0}
+.rp-act i{width:10px;height:10px;border-radius:50%;flex:none}
+.rp-act span{flex:1}
+.rp-act small{color:#5b6b86;font-size:13px;white-space:nowrap}

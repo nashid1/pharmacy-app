@@ -1,0 +1,60 @@
+/* Customer Management — builds on salesmen.css, medicines.css, history.css */
+.cm-grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+@media (max-width:1150px){.cm-grid{grid-template-columns:1fr}}
+.cm-left{display:flex;flex-direction:column;min-width:0}
+.cm-table{min-width:760px}
+.cm-two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:800px){.cm-two{grid-template-columns:1fr}}
+.cm-card{padding:18px 22px;min-width:0}
+.cm-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.cm-head h3{margin:0;display:flex;align-items:center;gap:10px;font-size:17px;color:#0b3d91}
+.cm-head h3 .ic{width:20px;height:20px;color:#1363d6}
+.cm-empty{margin:12px 0;color:#5b6b86;font-size:14px}
+.cm-tag{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:6px;font-size:11.5px;font-weight:600}
+.cm-tag.VIP{background:#efe8fd;color:#6d28d9}
+.cm-tag.Wholesale{background:#fff0dc;color:#b45309}
+
+.cm-rec{display:flex;flex-direction:column}
+.cm-rec div{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #eef2f9;font-size:14px;color:#0f2a5c}
+.cm-rec div:last-child{border-bottom:0}
+.cm-rec b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cm-rec .hs-av{margin-right:0}
+.cm-ph{color:#33435f}
+.cm-rec small{color:#5b6b86;font-size:12.5px;white-space:nowrap;min-width:64px;text-align:right}
+
+.cm-ins{display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding:6px 0}
+.cm-donut{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;flex:none}
+.cm-donut>div{width:98px;height:98px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 0 2px #eef2f9}
+.cm-donut strong{font-size:24px;color:#0b3d91;line-height:1.1}
+.cm-donut small{color:#5b6b86;font-size:12.5px}
+.cm-leg{flex:1;min-width:140px;display:flex;flex-direction:column;gap:12px}
+.cm-leg div{display:flex;align-items:center;gap:10px;font-size:14.5px;color:#0f2a5c}
+.cm-leg i{width:11px;height:11px;border-radius:50%;flex:none}
+.cm-leg span{flex:1}
+.cm-leg b{font-weight:600}
+
+.cm-right{display:flex;flex-direction:column;gap:18px}
+.cm-form{padding:0;overflow:hidden}
+.cm-fh{display:flex;align-items:center;gap:10px;padding:14px 18px;background:#0b3d91;color:#fff;font-weight:600;font-size:16px}
+.cm-fh .ic{width:20px;height:20px}
+.cm-fb{padding:16px 18px 18px}
+.cm-fb label{display:block;margin-bottom:12px;font-size:13.5px;font-weight:600;color:#0b3d91}
+.cm-fb label em{color:#e5484d;font-style:normal}
+.cm-fb input:not([type=radio]){display:block;width:100%;height:44px;margin-top:6px;border:1px solid #d5e2f5;border-radius:10px;padding:0 14px;font:inherit;font-size:14.5px;font-weight:400;background:#f7faff;color:#0f2a5c}
+.cm-fb input:not([type=radio]):focus{outline:2px solid #1363d6;outline-offset:1px;background:#fff}
+.cm-types>span{display:block;font-size:13.5px;font-weight:600;color:#0b3d91;margin-bottom:8px}
+.cm-types>div{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.cm-types label{display:inline-flex;align-items:center;gap:6px;margin:0;padding:7px 12px;border:1px solid #d5e2f5;border-radius:999px;font-weight:500;font-size:13.5px;cursor:pointer;background:#fff}
+.cm-types label.on{border-color:#1363d6;background:#e6f0ff;color:#1363d6}
+.cm-types input{accent-color:#1363d6}
+.cm-save{width:100%;height:46px;border:0;border-radius:10px;background:#1363d6;color:#fff;font:inherit;font-size:15px;font-weight:600;cursor:pointer;box-shadow:0 8px 16px rgba(19,99,214,.28)}
+.cm-save:hover{background:#0f56bd}
+.cm-save:disabled{opacity:.65;cursor:default}
+
+.cm-happy{display:flex;align-items:center;gap:14px;padding:22px;border-radius:16px;background:linear-gradient(135deg,#e3f7ee,#c9efdc);border:1px solid #b9e8d2}
+.cm-happy b{display:block;font-size:19px;line-height:1.3;color:#0f6b44}
+.cm-hi{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#fff;color:#e5484d;flex:none;box-shadow:0 6px 14px rgba(15,138,87,.2)}
+.cm-hi .ic{width:28px;height:28px}
+
+.cm-two2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.cm-two2 select{display:block;width:100%;height:46px;margin-top:6px;border:1px solid #d5e2f5;border-radius:10px;padding:0 14px;font:inherit;font-size:14.5px;background:#f7faff;color:#0f2a5c}
